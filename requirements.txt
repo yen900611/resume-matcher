@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-multipart
+pandas
+sentence-transformers
+scikit-learn
+streamlit
+requests
+datasets
+torch --index-url https://download.pytorch.org/whl/cpu
